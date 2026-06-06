@@ -1,0 +1,24 @@
+langchain-core
+langchain-community
+langchain-openai
+langchain-text-splitters
+langchain-huggingface
+
+faiss-cpu
+
+pdfplumber
+rapidocr-onnxruntime
+
+transformers
+torch
+
+python-dotenv
+pydantic
+sqlalchemy
+
+numpy
+sentence-transformers
+
+# 可选：用于 gradio.ipynb 中的 Web Demo
+gradio
+

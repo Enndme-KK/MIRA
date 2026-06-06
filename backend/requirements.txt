@@ -1,0 +1,26 @@
+flask>=3.0.0
+flask-cors>=4.0.0
+python-dotenv>=1.0.1
+pydantic>=2.6.0
+sqlalchemy>=2.0.25
+pymysql>=1.1.0
+alembic>=1.13.1
+openai>=1.40.0
+
+# RAG
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+faiss-cpu
+sentence-transformers
+
+# Upload knowledgebase loaders
+pypdf>=4.2.0
+docx2txt>=0.8
+websocket-client>=1.7.0
+aliyun-python-sdk-core>=2.16.0
+opencv-python>=4.9.0
+mediapipe>=0.10.14
+ultralytics>=8.2.0
+reportlab>=4.2.0
+

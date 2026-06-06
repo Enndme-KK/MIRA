@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+target/
+coverage/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Python cache and virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local databases and generated data
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+backend/data/*.db
+backend/data/*.sqlite*
+interview_robot/chat_history.db
+
+# Generated RAG/vector/model artifacts
+interview_robot/faiss_index*/
+interview_robot/model/
+interview_robot/.cache/
+backend/.cache/
+my_work/
+my_work/**/faiss_index*/
+my_work/**/model*/
+my_work/**/*.safetensors
+my_work/**/*.pt
+my_work/**/*.tflite
+
+# OS/editor files
+.DS_Store
+__MACOSX/
+._*
+Thumbs.db
+.vscode/
+
+# Tool/runtime caches
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# Local exports/logs
+output/
+*.log
+*.tar
+*.tar.gz
+*.zip
